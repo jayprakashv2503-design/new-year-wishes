@@ -1,0 +1,334 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Happy New Year Kanishka ❤️</title>
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<!-- Google Fonts -->
+<link href="https://fonts.googleapis.com/css2?family=Great+Vibes&family=Poppins:wght@300;400;500&display=swap" rel="stylesheet">
+
+<style>
+:root{
+  --pink:#ff9ebc;
+  --rose:#ff5e78;
+  --lavender:#cdb4db;
+  --cream:#fff1e6;
+  --dark:#2b2b2b;
+}
+
+*{
+  margin:0;
+  padding:0;
+  box-sizing:border-box;
+  font-family:'Poppins',sans-serif;
+}
+
+body{
+  background:linear-gradient(120deg,#ffe6f0,#fff0f5);
+  color:#333;
+  overflow-x:hidden;
+}
+
+section{
+  min-height:100vh;
+  padding:60px 20px;
+  display:none;
+  animation:fadeIn 1.2s ease;
+}
+
+section.active{
+  display:block;
+}
+
+h1,h2{
+  font-family:'Great Vibes',cursive;
+  color:var(--rose);
+  text-align:center;
+  margin-bottom:20px;
+}
+
+p{
+  max-width:800px;
+  margin:auto;
+  line-height:1.8;
+  font-size:18px;
+  text-align:center;
+}
+
+button{
+  background:var(--rose);
+  border:none;
+  color:white;
+  padding:14px 28px;
+  font-size:16px;
+  border-radius:30px;
+  cursor:pointer;
+  margin-top:25px;
+  transition:0.3s;
+}
+
+button:hover{
+  background:#ff2f5f;
+  transform:scale(1.05);
+}
+
+.center{
+  text-align:center;
+}
+
+/* Floating Hearts */
+.heart{
+  position:fixed;
+  color:rgba(255,100,150,0.4);
+  animation:float 8s linear infinite;
+}
+
+@keyframes float{
+  0%{transform:translateY(100vh);}
+  100%{transform:translateY(-10vh);}
+}
+
+/* Fade */
+@keyframes fadeIn{
+  from{opacity:0; transform:translateY(20px);}
+  to{opacity:1; transform:translateY(0);}
+}
+
+/* Music Button */
+.music-btn{
+  position:fixed;
+  top:15px;
+  right:15px;
+  background:white;
+  color:var(--rose);
+  border-radius:50%;
+  padding:12px;
+  font-size:18px;
+  z-index:999;
+}
+
+/* Card */
+.card{
+  background:white;
+  border-radius:20px;
+  padding:25px;
+  margin:20px auto;
+  max-width:700px;
+  box-shadow:0 15px 30px rgba(0,0,0,0.1);
+}
+</style>
+</head>
+
+<body>
+
+<button class="music-btn" onclick="toggleMusic()">🎵</button>
+
+<audio id="bgMusic" loop>
+  <source src="https://cdn.pixabay.com/download/audio/2023/03/14/audio_4d7bcdff45.mp3" type="audio/mp3">
+</audio>
+
+<!-- 🌸 PAGE 1 -->
+<section id="page1" class="active">
+  <h1>Happy New Year Kanishka ❤️</h1>
+  <p>
+    As this New Year begins, I wanted to give you something different…
+    something made with time, care, and pure feelings.
+  </p>
+  <div class="center">
+    <button onclick="nextPage()">Start Our Little Journey ✨</button>
+  </div>
+</section>
+
+<!-- 🌸 PAGE 2 -->
+<section>
+  <h2>Why You Are Special 🌸</h2>
+  <p>
+    Your smile has a softness that calms hearts.
+    Your kindness speaks even when words are silent.
+    Your presence makes ordinary moments feel warm and safe.
+  </p>
+  <div class="center"><button onclick="nextPage()">Next 💗</button></div>
+</section>
+
+<!-- 🌸 PAGE 3 -->
+<section>
+  <h2>From Jay Prakash 🤍</h2>
+  <p>
+    I created this website only for you.
+    Not to impress… but to express.
+    Because some feelings deserve more than simple words.
+  </p>
+  <div class="center"><button onclick="nextPage()">Continue 🌷</button></div>
+</section>
+
+<!-- 🌸 PAGE 4 -->
+<section>
+  <h2>Our Story ✨</h2>
+  <p>
+    Maybe destiny didn’t shout our names loudly…
+    maybe it whispered gently and waited for the right moment.
+  </p>
+  <div class="center"><button onclick="nextPage()">Next 💫</button></div>
+</section>
+
+<!-- 🌸 PAGE 5 -->
+<section>
+  <h2>Moments 📸</h2>
+  <div class="card">A smile worth remembering</div>
+  <div class="card">A conversation that stayed</div>
+  <div class="card">A feeling that grew silently</div>
+  <div class="center"><button onclick="nextPage()">Next 💕</button></div>
+</section>
+
+<!-- 🌸 PAGE 6 -->
+<section>
+  <h2>What My Heart Says 💖</h2>
+  <p id="typeText"></p>
+  <div class="center"><button onclick="nextPage()">Next ❤️</button></div>
+</section>
+
+<!-- 🌸 PAGE 7 -->
+<section>
+  <h2>Confession ❤️</h2>
+  <p>
+    I don’t promise perfection.
+    But I promise honesty, care, and respect.
+  </p>
+  <div class="center">
+    <button onclick="showYes()">Yes, I Feel Something Too 💕</button>
+    <br><br>
+    <button onclick="showTime()">Let’s Take Time 🌸</button>
+  </div>
+</section>
+
+<!-- 🌸 PAGE 8 -->
+<section>
+  <h2>My Promises 🤍</h2>
+  <div class="card">I will respect your feelings</div>
+  <div class="card">I will support your dreams</div>
+  <div class="card">I will always be honest</div>
+  <div class="center"><button onclick="nextPage()">Next ✨</button></div>
+</section>
+
+<!-- 🌸 PAGE 9 -->
+<section>
+  <h2>Love Game 🎮</h2>
+  <p>How well do you know Jay?</p>
+  <div class="card">Answer: He made this website only for you ❤️</div>
+  <div class="center"><button onclick="nextPage()">Next 🎁</button></div>
+</section>
+
+<!-- 🌸 PAGE 10 -->
+<section>
+  <h2>Compliment Generator ✨</h2>
+  <p id="compliment">Click below 💗</p>
+  <div class="center">
+    <button onclick="generateCompliment()">Click for a Compliment</button>
+    <br><br>
+    <button onclick="nextPage()">Next 💌</button>
+  </div>
+</section>
+
+<!-- 🌸 PAGE 11 -->
+<section>
+  <h2>My Letter 💌</h2>
+  <p>
+    If words could hold feelings, this letter would be heavy.
+    You matter more than you realize.
+  </p>
+  <div class="center"><button onclick="nextPage()">Next 🎆</button></div>
+</section>
+
+<!-- 🌸 PAGE 12 -->
+<section>
+  <h2>Surprise 🎁</h2>
+  <p>
+    You are the surprise life gave me without asking.
+  </p>
+  <div class="center"><button onclick="nextPage()">Next ✨</button></div>
+</section>
+
+<!-- 🌸 PAGE 13 -->
+<section>
+  <h2>New Year Wish 🎆</h2>
+  <p>
+    May this year bring peace, smiles, and beautiful moments for you.
+  </p>
+  <div class="center"><button onclick="nextPage()">Next ❣️</button></div>
+</section>
+
+<!-- 🌸 PAGE 14 -->
+<section>
+  <h2>One Question ❣️</h2>
+  <p>
+    Can I stay in your life and try to make you smile every day?
+  </p>
+  <div class="center"><button onclick="nextPage()">Final 🌹</button></div>
+</section>
+
+<!-- 🌸 PAGE 15 -->
+<section>
+  <h1>Thank You 🌹</h1>
+  <p>
+    Thank you for your time, your smile, and your presence.
+    <br><br>
+    <b>From Jay Prakash, with pure feelings for Kanishka.</b>
+  </p>
+</section>
+
+<script>
+let pages=document.querySelectorAll("section");
+let index=0;
+
+function nextPage(){
+  pages[index].classList.remove("active");
+  index++;
+  if(index<pages.length){
+    pages[index].classList.add("active");
+  }
+}
+
+function toggleMusic(){
+  let music=document.getElementById("bgMusic");
+  if(music.paused) music.play();
+  else music.pause();
+}
+
+/* Typewriter */
+let text="Some feelings don’t rush… they stay, they grow, they become real.";
+let i=0;
+function type(){
+  if(i<text.length){
+    document.getElementById("typeText").innerHTML+=text.charAt(i);
+    i++;
+    setTimeout(type,70);
+  }
+}
+type();
+
+/* Compliments */
+let compliments=[
+"You have a beautiful soul 🌸",
+"Your smile makes the world softer 💗",
+"You are effortlessly special ✨",
+"Your presence feels peaceful 🤍"
+];
+function generateCompliment(){
+  document.getElementById("compliment").innerText=
+  compliments[Math.floor(Math.random()*compliments.length)];
+}
+
+/* Floating Hearts */
+for(let i=0;i<30;i++){
+  let h=document.createElement("div");
+  h.className="heart";
+  h.innerHTML="❤";
+  h.style.left=Math.random()*100+"vw";
+  h.style.animationDuration=5+Math.random()*5+"s";
+  document.body.appendChild(h);
+}
+</script>
+
+</body>
+</html>
